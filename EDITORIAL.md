@@ -1,0 +1,7 @@
+# AI Learning Notes editorial guide
+
+Use the clean Pip and Dot style shown in Thisandu’s uploaded KV-Cache reference. The existing /lessons/linear-regression.html page is the live template. Use assets/studio.css, assets/characters.svg and assets/studio.js; keep the archive and existing lesson URLs stable. Add lesson cards inside nav.catalog after the NEW LESSON marker. Keep this separate from EEE Bench Notes.
+
+A proper lesson is a four-to-six-minute experience when useful, with a direct answer, natural hook, several short original Pip and Dot turns with the matching illustrated mascots, worked mechanism, key limitation, useful next step, and a check-yourself question. Give readers two meaningful activities: a step-by-step animated flow with a manual option and a separate topic-specific experiment. Add graphs with labeled units and real public data when relevant. Cite primary sources near the mechanism. When a real photo teaches something, choose a relevant photo with verified reuse rights and credit the creator and license. No decorative filler or false live-model claims.
+
+Follow the existing mobile layout, readable widths and contrast. Keep the lesson readable without JavaScript. Check keyboard controls and reduced motion. Preserve the design and archive content. Do not publish private notes, course images, graded solutions or private data. Skip or report a weak lesson rather than filling a quota.
